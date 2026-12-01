@@ -12,8 +12,8 @@
 <meta name="robots" content="index, follow, max-image-preview:large">
 <link rel="canonical" href="https://ingtech.pro/">
 
-<!-- ===== ЯНДЕКС / GOOGLE ПОДТВЕРЖДЕНИЕ (вставьте свои коды) ===== -->
-<!-- <meta name="yandex-verification" content="ВАШ_КОД_ЯНДЕКС_ВЕБМАСТЕР"> -->
+<!-- ===== ЯНДЕКС / GOOGLE ПОДТВЕРЖДЕНИЕ  ===== -->
+<meta name="yandex-verification" content="f80cb2ad99ccb017" />
 <!-- <meta name="google-site-verification" content="ВАШ_КОД_GOOGLE_SEARCH_CONSOLE"> -->
 
 <!-- ===== OPEN GRAPH ===== -->
