@@ -3,9 +3,40 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>ИНГТЕХ — разработка, серверы, консалтинг</title>
+
+<!-- ===== БАЗОВОЕ SEO ===== -->
+<title>ИНГТЕХ — IT-компания в Ингушетии | Разработка сайтов, приложений и серверов</title>
+<meta name="description" content="ИНГТЕХ — быстроразвивающаяся IT-компания из Ингушетии. Разработка сайтов, мобильных приложений, аренда серверов, консалтинг и интеграции. Работаем по всей России, локальная поддержка по республике.">
+<meta name="keywords" content="IT-компания Ингушетия, разработка сайтов Назрань, мобильные приложения Ингушетия, аренда серверов, IT-консалтинг Ингушетия, ИНГТЕХ">
+<meta name="author" content="ООО «ИНГТЕХ»">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="canonical" href="https://ingtech.pro/">
+
+<!-- ===== ЯНДЕКС / GOOGLE ПОДТВЕРЖДЕНИЕ (вставьте свои коды) ===== -->
+<!-- <meta name="yandex-verification" content="ВАШ_КОД_ЯНДЕКС_ВЕБМАСТЕР"> -->
+<!-- <meta name="google-site-verification" content="ВАШ_КОД_GOOGLE_SEARCH_CONSOLE"> -->
+
+<!-- ===== OPEN GRAPH ===== -->
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:site_name" content="ИНГТЕХ">
+<meta property="og:title" content="ИНГТЕХ — IT-компания в Ингушетии | Разработка сайтов и приложений, аренда серверов и ИТ-услуги">
+<meta property="og:description" content="Быстроразвивающаяся IT-команда из Ингушетии: сайты, мобильные приложения, серверы, консалтинг. Работаем по всей России.">
+<meta property="og:url" content="https://ingtech.pro/">
+<meta property="og:image" content="https://ingtech.pro/og-cover.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="ИНГТЕХ — IT-компания в Ингушетии">
+<meta name="twitter:description" content="Разработка сайтов, приложений и инфраструктуры. IT-команда из Ингушетии.">
+<meta name="twitter:image" content="https://ingtech.pro/og-cover.jpg">
+
+<!-- ===== FAVICON (добавьте файлы) ===== -->
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+
+<!-- ===== СТИЛИ И ШРИФТЫ ===== -->
 <script src="https://cdn.tailwindcss.com"></script>
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
 <style>
   body { font-family: 'Manrope', sans-serif; }
   .mono { font-family: 'JetBrains Mono', monospace; }
@@ -24,6 +55,82 @@
   .proj-thumb { filter: grayscale(20%); transition: filter .3s ease; }
   .proj-row:hover .proj-thumb { filter: grayscale(0%); }
 </style>
+
+@verbatim
+
+<!-- ===== СТРУКТУРИРОВАННЫЕ ДАННЫЕ: LocalBusiness + Organization ===== -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ProfessionalService",
+  "@id": "https://ingtech.pro/#organization",
+  "name": "ИНГТЕХ",
+  "legalName": "ООО «ИНГТЕХ»",
+  "alternateName": "INGTECH",
+  "description": "Быстроразвивающаяся IT-компания в Ингушетии: разработка сайтов, мобильных приложений, аренда серверов, консалтинг и интеграции. IT-команда, работаем по всей России.",
+  "url": "https://ingtech.pro/",
+  "logo": "https://ingtech.pro/logo.png",
+  "image": "https://ingtech.pro/og-cover.jpg",
+  "telephone": "+7-906-791-31-31",
+  "email": "support@ingtech.pro",
+  "priceRange": "₽₽",
+  "currenciesAccepted": "RUB",
+  "paymentAccepted": "Безналичный расчёт, Счёт, Договор",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "пр. Базоркина, 69",
+    "addressLocality": "Назрань",
+    "addressRegion": "Республика Ингушетия",
+    "postalCode": "386150",
+    "addressCountry": "RU"
+  },
+  "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 43.2264,
+    "longitude": 44.7732
+  },
+  "areaServed": [
+    { "@type": "AdministrativeArea", "name": "Республика Ингушетия" },
+    { "@type": "Country", "name": "Россия" }
+  ],
+  "knowsAbout": [
+    "Разработка сайтов", "Мобильные приложения", "Аренда серверов",
+    "IT-консалтинг", "Интеграции и автоматизация", "DevOps", "Техническое задание"
+  ],
+  "sameAs": [
+    "https://t.me/ingtech",
+    "https://github.com/ingtech",
+    "https://vk.com/ingtech"
+  ],
+  "openingHoursSpecification": [{
+    "@type": "OpeningHoursSpecification",
+    "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"],
+    "opens": "09:00",
+    "closes": "18:00"
+  }],
+  "makesOffer": [
+    { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Разработка сайтов в Ингушетии" } },
+    { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Мобильные приложения iOS и Android" } },
+    { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Аренда VPS и выделенных серверов" } },
+    { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "IT-консалтинг и аудит" } }
+  ]
+}
+</script>
+
+<!-- ===== СТРУКТУРИРОВАННЫЕ ДАННЫЕ: WebSite + поиск ===== -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "@id": "https://ingtech.pro/#website",
+  "url": "https://ingtech.pro/",
+  "name": "ИНГТЕХ — IT-компания в Ингушетии",
+  "publisher": { "@id": "https://ingtech.pro/#organization" },
+  "inLanguage": "ru-RU"
+}
+</script>
+@endverbatim
+
 </head>
 <body class="bg-[#f7f6f3] text-stone-900 antialiased noise">
 
@@ -388,11 +495,11 @@
       </div>
       <div>
         <dt class="mono text-[10px] uppercase tracking-wider text-stone-400 mb-1">р/с</dt>
-        <dd class="mono text-stone-800">40702810300000012345</dd>
+        <dd class="mono text-stone-800">40702810860510000992</dd>
       </div>
       <div class="sm:col-span-2">
         <dt class="mono text-[10px] uppercase tracking-wider text-stone-400 mb-1">банк</dt>
-        <dd class="text-stone-800 leading-snug">АО «Банк Пример», БИК 044525225, к/с 30101810400000000225</dd>
+        <dd class="text-stone-800 leading-snug">СТАВРОПОЛЬСКОЕ ОТДЕЛЕНИЕ N5230 ПАО СБЕРБАНК, БИК 040702615, к/с 30101810907020000615</dd>
       </div>
       <div>
         <dt class="mono text-[10px] uppercase tracking-wider text-stone-400 mb-1">юридический адрес</dt>
@@ -400,7 +507,7 @@
       </div>
     </div>
     <p class="mt-8 text-[11px] text-stone-400 leading-relaxed max-w-2xl">
-      Указанные данные приведены для примера. Актуальные реквизиты и карточку контрагента вышлем по запросу на <a href="mailto:hi@ingtech.ru" class="underline hover:text-stone-600">support@ingtech.pro</a>.
+      Дополнительную информацию вышлем по запросу на <a href="mailto:hi@ingtech.ru" class="underline hover:text-stone-600">support@ingtech.pro</a>.
     </p>
   </div>
 </section>
@@ -455,5 +562,19 @@
     document.getElementById('mmenu').classList.toggle('hidden');
   });
 </script>
+
+<!-- Yandex.Metrika counter -->
+<script type="text/javascript">
+    (function(m,e,t,r,i,k,a){
+        m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+        m[i].l=1*new Date();
+        for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+        k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)
+    })(window, document,'script','https://mc.yandex.ru/metrika/tag.js?id=114801369', 'ym');
+
+    ym(114801369, 'init', {ssr:true, webvisor:true, clickmap:true, ecommerce:"dataLayer", referrer: document.referrer, url: location.href, accurateTrackBounce:true, trackLinks:true});
+</script>
+<noscript><div><img src="https://mc.yandex.ru/watch/114801369" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+<!-- /Yandex.Metrika counter -->
 </body>
 </html>
