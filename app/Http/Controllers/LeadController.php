@@ -60,7 +60,9 @@ class LeadController extends Controller
               . "<b>Связь:</b> {$contact}\n"
               . "<b>Задача:</b> {$message}";
 
-        $url = implode('', ['https://', 'api.telegram.org', '/bot', $token, '/sendMessage']);
+        $baseUrl = rtrim(config('services.telegram.api_url'), '/');
+        $url = "{$baseUrl}/bot{$token}/sendMessage";
+
 
         try {
             $response = Http::timeout(5)->post($url, [
