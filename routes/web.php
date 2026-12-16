@@ -16,5 +16,8 @@ Route::post('/leads', [LeadController::class, 'store'])
     ->middleware('throttle:5,1')
     ->name('leads.store');
 
+    Route::view('/privacy', 'privacy')->name('privacy');
+
+
 
 require __DIR__.'/settings.php';
