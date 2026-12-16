@@ -60,8 +60,10 @@ class LeadController extends Controller
               . "<b>Связь:</b> {$contact}\n"
               . "<b>Задача:</b> {$message}";
 
+        $url = implode('', ['https://', 'api.telegram.org', '/bot', $token, '/sendMessage']);
+
         try {
-            $response = Http::timeout(5)->post("https://telegram.org{$token}/sendMessage", [
+            $response = Http::timeout(5)->post($url, [
                 'chat_id'    => $chatId,
                 'text'       => $text,
                 'parse_mode' => 'HTML',
@@ -70,7 +72,6 @@ class LeadController extends Controller
             if (! $response->successful()) {
                 Log::error('Telegram API error: ' . $response->body());
             }
-
         } catch (\Throwable $e) {
             // Если Telegram недоступен, пользователь не увидит ошибку 500, а заявка останется в БД
             Log::error('Ошибка отправки заявки в Telegram: ' . $e->getMessage());
