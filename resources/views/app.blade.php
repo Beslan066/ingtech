@@ -172,6 +172,7 @@
 </section>
 
 <!-- Projects (превью на главной) — с превью-фото -->
+ {{--
 <section id="projects" class="py-16 sm:py-24 border-b border-stone-200">
   <div class="max-w-6xl mx-auto px-5 sm:px-8">
     <div class="flex items-baseline justify-between mb-10 sm:mb-14">
@@ -259,6 +260,7 @@
     </div>
   </div>
 </section>
+--}}
 
 <!-- Contact -->
 <section id="contact" class="py-16 sm:py-24">
