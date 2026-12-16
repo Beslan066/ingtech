@@ -138,7 +138,7 @@
 <header class="border-b border-stone-200/80 bg-[#f7f6f3]/85 backdrop-blur sticky top-0 z-50">
   <div class="max-w-6xl mx-auto px-5 sm:px-8">
     <div class="flex items-center justify-between h-16">
-      <a href="#" class="flex items-baseline gap-1">
+      <a href="/" class="flex items-baseline gap-1">
         <span class="text-xl font-extrabold tracking-tight">ИНГТЕХ</span>
       </a>
       <nav class="hidden md:flex items-center gap-7 text-[13px] font-medium text-stone-600">
