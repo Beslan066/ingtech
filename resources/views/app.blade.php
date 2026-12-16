@@ -434,36 +434,66 @@
         <h2 class="text-2xl sm:text-3xl font-extrabold tracking-tight leading-snug mb-5">Расскажите, что нужно сделать</h2>
         <p class="text-sm text-stone-500 leading-relaxed mb-8 max-w-sm">Отвечаем в течение рабочего дня. Если задача сложная — предложим созвон на 20–30 минут.</p>
         <div class="space-y-3 text-sm">
-          <p><span class="mono text-[11px] text-stone-400 mr-2">тел.</span> <a href="tel:+74951234567" class="hover:text-stone-500 link-underline">+7 906 791-31-31</a></p>
-          <p><span class="mono text-[11px] text-stone-400 mr-2">mail</span> <a href="mailto:hi@ingtech.ru" class="hover:text-stone-500 link-underline">support@ingtech.pro</a></p>
+          <p><span class="mono text-[11px] text-stone-400 mr-2">тел.</span> <a href="tel:+79067913131" class="hover:text-stone-500 link-underline">+7 906 791-31-31</a></p>
+          <p><span class="mono text-[11px] text-stone-400 mr-2">mail</span> <a href="mailto:support@ingtech.pro" class="hover:text-stone-500 link-underline">support@ingtech.pro</a></p>
           <p><span class="mono text-[11px] text-stone-400 mr-2">офис</span> Назрань, пр.Базоркина 69</p>
         </div>
       </div>
+
       <div class="lg:col-span-7">
-        <form class="bg-white border border-stone-200 rounded-lg p-6 sm:p-8 space-y-5">
+        <form action="{{ route('leads.store') }}" method="POST" class="bg-white border border-stone-200 rounded-lg p-6 sm:p-8 space-y-5">
+          @csrf
+          {{-- Honeypot-ловушка от ботов --}}
+          <input type="text" name="website" class="hidden" tabindex="-1" autocomplete="off">
+
+          @if (session('lead_success'))
+            <div class="p-3.5 rounded-md bg-stone-900 text-stone-50 text-xs leading-relaxed">
+              {{ session('lead_success') }}
+            </div>
+          @endif
+
+          @if ($errors->any())
+            <div class="p-3.5 rounded-md bg-red-50 border border-red-200 text-red-700 text-xs space-y-1">
+              @foreach ($errors->all() as $error)
+                <p>{{ $error }}</p>
+              @endforeach
+            </div>
+          @endif
+
           <div class="grid sm:grid-cols-2 gap-5">
             <div>
-              <label class="mono text-[10px] uppercase tracking-wider text-stone-400 block mb-1.5">имя</label>
-              <input type="text" placeholder="Иван" class="w-full px-0 py-2 bg-transparent border-0 border-b border-stone-300 focus:border-stone-900 focus:ring-0 outline-none text-sm placeholder:text-stone-300 transition-colors">
+              <label for="lead-name" class="mono text-[10px] uppercase tracking-wider text-stone-400 block mb-1.5">имя</label>
+              <input id="lead-name" type="text" name="name" value="{{ old('name') }}" required placeholder="Иван" class="w-full px-0 py-2 bg-transparent border-0 border-b border-stone-300 focus:border-stone-900 focus:ring-0 outline-none text-sm placeholder:text-stone-300 transition-colors">
             </div>
             <div>
-              <label class="mono text-[10px] uppercase tracking-wider text-stone-400 block mb-1.5">связь</label>
-              <input type="text" placeholder="телефон или email" class="w-full px-0 py-2 bg-transparent border-0 border-b border-stone-300 focus:border-stone-900 focus:ring-0 outline-none text-sm placeholder:text-stone-300 transition-colors">
+              <label for="lead-contact" class="mono text-[10px] uppercase tracking-wider text-stone-400 block mb-1.5">связь</label>
+              <input id="lead-contact" type="text" name="contact" value="{{ old('contact') }}" required placeholder="телефон или email" class="w-full px-0 py-2 bg-transparent border-0 border-b border-stone-300 focus:border-stone-900 focus:ring-0 outline-none text-sm placeholder:text-stone-300 transition-colors">
             </div>
           </div>
+
           <div>
-            <label class="mono text-[10px] uppercase tracking-wider text-stone-400 block mb-1.5">задача</label>
-            <textarea rows="3" placeholder="Пара предложений о том, что нужно" class="w-full px-0 py-2 bg-transparent border-0 border-b border-stone-300 focus:border-stone-900 focus:ring-0 outline-none text-sm placeholder:text-stone-300 resize-none transition-colors"></textarea>
+            <label for="lead-message" class="mono text-[10px] uppercase tracking-wider text-stone-400 block mb-1.5">задача</label>
+            <textarea id="lead-message" name="message" rows="3" placeholder="Пара предложений о том, что нужно" class="w-full px-0 py-2 bg-transparent border-0 border-b border-stone-300 focus:border-stone-900 focus:ring-0 outline-none text-sm placeholder:text-stone-300 resize-none transition-colors">{{ old('message') }}</textarea>
           </div>
-          <div class="flex items-center justify-between gap-4 pt-2">
-            <p class="text-[11px] text-stone-400 leading-snug max-w-[180px]">Нажимая кнопку, вы соглашаетесь с политикой конфиденциальности.</p>
-            <button type="submit" class="text-[13px] font-semibold px-6 py-3 bg-stone-900 text-stone-50 rounded-md hover:bg-stone-700 transition-colors shrink-0">Отправить</button>
+
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pt-2">
+            <label class="flex items-start gap-2.5 cursor-pointer max-w-[260px]">
+              <input type="checkbox" name="privacy" value="1" {{ old('privacy') ? 'checked' : '' }} required class="mt-0.5 rounded border-stone-300 text-stone-900 focus:ring-stone-900">
+              <span class="text-[11px] text-stone-400 leading-snug">
+                Соглашаюсь с <a href="{{ url('/privacy') }}" target="_blank" class="underline hover:text-stone-700">политикой обработки персональных данных</a>.
+              </span>
+            </label>
+
+            <button type="submit" class="text-[13px] font-semibold px-6 py-3 bg-stone-900 text-stone-50 rounded-md hover:bg-stone-700 transition-colors shrink-0">
+              Отправить
+            </button>
           </div>
         </form>
       </div>
     </div>
   </div>
 </section>
+
 
 <!-- Реквизиты -->
 <section id="legal" class="py-12 sm:py-16 border-t border-stone-200 bg-stone-100/40">
