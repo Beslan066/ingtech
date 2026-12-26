@@ -7,7 +7,7 @@ use App\Http\Controllers\CompanyPageController;
 
 
 Route::inertia('/', 'welcome')->name('home');
-Route::inertia('/projects', 'projects')->name('projects');
+Route::get('/projects', [CompanyPageController::class, 'projects'])->name('projects');
 Route::get('/news', [CompanyPageController::class, 'newsIndex'])->name('news.index');
 Route::get('/news/{slug}', [CompanyPageController::class, 'newsShow'])->name('news.show');
 Route::get('/sitemap.xml', [CompanyPageController::class, 'sitemap'])->name('sitemap');

@@ -160,7 +160,7 @@
   <div id="mmenu" class="hidden md:hidden border-t border-stone-200 px-5 py-4 space-y-3 text-sm font-medium">
     <a href="#services" class="block hover:text-stone-500">услуги</a>
     <a href="#about" class="block hover:text-stone-500">подход</a>
-    <a href="{{ route('projects') }}" class="block hover:text-stone-500">проекты</a>
+    <a href="{{ route('projects') }}" class="block hover:text-stone-500">внутренние проекты</a>
     <a href="{{ route('news.index') }}" class="block hover:text-stone-500">новости</a>
     <a href="{{ route('home') }}#contact" class="block hover:text-stone-500">контакты</a>
   </div>
@@ -181,8 +181,8 @@
         <ul class="space-y-2 text-sm">
           <li><a href="#services" class="hover:text-stone-200 transition-colors">Услуги</a></li>
           <li><a href="#about" class="hover:text-stone-200 transition-colors">Подход</a></li>
-          <li><a href="{{ route('projects') }}" class="hover:text-stone-200 transition-colors">Проекты</a></li>
-          <li><a href="{{ route('news') }}" class="hover:text-stone-200 transition-colors">Новости</a></li>
+          <li><a href="{{ route('projects') }}" class="hover:text-stone-200 transition-colors">Внутренние проекты</a></li>
+          <li><a href="{{ route('news.index') }}" class="hover:text-stone-200 transition-colors">Новости</a></li>
           <li><a href="#contact" class="hover:text-stone-200 transition-colors">Контакты</a></li>
         </ul>
       </div>

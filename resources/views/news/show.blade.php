@@ -1,4 +1,4 @@
-@extends('layouts.app')
+@extends('layouts.main')
 
 @section('content')
 <main class="max-w-3xl mx-auto px-5 sm:px-8 py-16 md:py-24">

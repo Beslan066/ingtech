@@ -1,12 +1,11 @@
-@extends('layouts.app')
+@extends('layouts.main')
 
 @section('content')
 <main class="max-w-6xl mx-auto px-5 sm:px-8 py-16 md:py-24">
     <!-- Заголовок страницы -->
     <div class="max-w-3xl mb-16">
-        <p class="mono text-[11px] uppercase tracking-widest text-stone-400 mb-3">портфолио и собственные продукты</p>
         <h1 class="text-4xl sm:text-5xl font-extrabold tracking-tight text-stone-900 leading-[1.1]">
-            Проекты, которые мы <span class="text-stone-400">спроектировали и запустили</span>
+            Наши внутренние <span class="text-stone-400">проекты</span>
         </h1>
         <p class="mt-5 text-base sm:text-lg text-stone-600 leading-relaxed">
             Создаём собственные SaaS-платформы и заказные цифровые продукты: от архитектуры баз данных и серверной инфраструктуры до интерфейсов и платежных шлюзов.
