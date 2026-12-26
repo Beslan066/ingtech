@@ -144,9 +144,9 @@
       <nav class="hidden md:flex items-center gap-7 text-[13px] font-medium text-stone-600">
         <a href="#services" class="link-underline hover:text-stone-900">услуги</a>
         <a href="#about" class="link-underline hover:text-stone-900">подход</a>
-        <a href="#projects" class="link-underline hover:text-stone-900">проекты</a>
-        <a href="#process" class="link-underline hover:text-stone-900">как работаем</a>
-        <a href="#contact" class="link-underline hover:text-stone-900">контакты</a>
+        <a href="{{ route('projects') }}" class="link-underline hover:text-stone-900">проекты</a>
+        <a href="{{ route('news.index') }}" class="link-underline hover:text-stone-900">новости</a>
+        <a href="{{ route('home') }}#contact" class="link-underline hover:text-stone-900">контакты</a>
       </nav>
       <div class="flex items-center gap-4">
         <a href="tel:+74951234567" class="hidden sm:block mono text-xs text-stone-500 hover:text-stone-900">+7 906 791-31-31</a>
@@ -160,9 +160,9 @@
   <div id="mmenu" class="hidden md:hidden border-t border-stone-200 px-5 py-4 space-y-3 text-sm font-medium">
     <a href="#services" class="block hover:text-stone-500">услуги</a>
     <a href="#about" class="block hover:text-stone-500">подход</a>
-    <a href="#projects" class="block hover:text-stone-500">проекты</a>
-    <a href="#process" class="block hover:text-stone-500">как работаем</a>
-    <a href="#contact" class="block hover:text-stone-500">контакты</a>
+    <a href="{{ route('projects') }}" class="block hover:text-stone-500">проекты</a>
+    <a href="{{ route('news.index') }}" class="block hover:text-stone-500">новости</a>
+    <a href="{{ route('home') }}#contact" class="block hover:text-stone-500">контакты</a>
   </div>
 </header>
 
@@ -181,7 +181,8 @@
         <ul class="space-y-2 text-sm">
           <li><a href="#services" class="hover:text-stone-200 transition-colors">Услуги</a></li>
           <li><a href="#about" class="hover:text-stone-200 transition-colors">Подход</a></li>
-          <li><a href="projects.html" class="hover:text-stone-200 transition-colors">Проекты</a></li>
+          <li><a href="{{ route('projects') }}" class="hover:text-stone-200 transition-colors">Проекты</a></li>
+          <li><a href="{{ route('news') }}" class="hover:text-stone-200 transition-colors">Новости</a></li>
           <li><a href="#contact" class="hover:text-stone-200 transition-colors">Контакты</a></li>
         </ul>
       </div>

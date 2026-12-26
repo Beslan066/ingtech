@@ -2,10 +2,15 @@
 
 use Illuminate\Support\Facades\Route;
 use App\Http\Controllers\LeadController;
+use App\Http\Controllers\CompanyPageController;
+
 
 
 Route::inertia('/', 'welcome')->name('home');
 Route::inertia('/projects', 'projects')->name('projects');
+Route::get('/news', [CompanyPageController::class, 'newsIndex'])->name('news.index');
+Route::get('/news/{slug}', [CompanyPageController::class, 'newsShow'])->name('news.show');
+Route::get('/sitemap.xml', [CompanyPageController::class, 'sitemap'])->name('sitemap');
 
 Route::middleware(['auth', 'verified'])->group(function () {
     Route::inertia('dashboard', 'dashboard')->name('dashboard');
