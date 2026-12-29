@@ -306,6 +306,17 @@
               <label for="lead-contact" class="mono text-[10px] uppercase tracking-wider text-stone-400 block mb-1.5">связь</label>
               <input id="lead-contact" type="text" name="contact" value="{{ old('contact') }}" required placeholder="телефон или email" class="w-full px-0 py-2 bg-transparent border-0 border-b border-stone-300 focus:border-stone-900 focus:ring-0 outline-none text-sm placeholder:text-stone-300 transition-colors">
             </div>
+            {{-- 1. Улучшенный Honeypot (без display: none) --}}
+            <div style="position: absolute; left: -9999px; opacity: 0; pointer-events: none;" aria-hidden="true">
+                <input type="text" name="middle_name_confirm" tabindex="-1" autocomplete="off">
+            </div>
+
+            {{-- 2. Метка времени загрузки страницы --}}
+            <input type="hidden" name="form_loaded_at" value="{{ encrypt(now()->timestamp) }}">
+
+            {{-- 3. Токен, который заполнит только браузер с JS --}}
+            <input type="hidden" name="js_token" id="js-token" value="">
+
           </div>
 
           <div>

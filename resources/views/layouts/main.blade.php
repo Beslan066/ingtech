@@ -233,5 +233,23 @@
 </script>
 <noscript><div><img src="https://mc.yandex.ru/watch/114801369" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
 <!-- /Yandex.Metrika counter -->
+
+
+<script>
+    document.addEventListener('DOMContentLoaded', () => {
+        const form = document.querySelector('#contact form');
+        const tokenInput = document.getElementById('js-token');
+        if (!form || !tokenInput) return;
+
+        const unlockForm = () => {
+            tokenInput.value = btoa(window.location.hostname + '_human');
+        };
+
+        ['focusin', 'mousemove', 'touchstart'].forEach(evt => {
+            form.addEventListener(evt, unlockForm, { once: true });
+        });
+    });
+</script>
+
 </body>
 </html>
